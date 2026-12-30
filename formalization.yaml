@@ -1,0 +1,80 @@
+version: "v0.4"
+project:
+  name: "Quadratic influence beyond the Boolean cube"
+  description: >-
+    Explicit dimension-free variance-squared bound for quadratic functions of
+    independent inputs, including heterogeneous finite positive-support laws
+    and general arbitrary-index probability products with L²-closed
+    Hoeffding degree at most two. The exact coefficient is
+    (2(1+sqrt(2))sqrt(3)+11901/6250)^2, approximately 105.41624.
+  authors: ["Devin J. Wright"]
+  responsible_maintainers: ["Devin J. Wright"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.PR", "math.FA"]
+  msc2020: ["60E15", "46B09", "68Q12", "03B35"]
+sources:
+  - title: "Quadratic influence beyond the Boolean cube"
+    type: preprint
+    id: "https://doi.org/10.5281/zenodo.24516569"
+    relationship: formalizes
+    location: "Theorems 1.1 and 1.4"
+    note: "Manuscript rights are separate from the Apache-2.0 proof source license."
+  - title: "NIGHTFALL quadratic influence proof development"
+    type: formalization
+    id: "https://github.com/d3lefts/d3lefts/tree/4648e6da919b0fc1da91d47480cddc45c424233a/research/nightfall/formalization"
+    relationship: adapts
+    note: "Original successful historical proof source; exact module closure is specified in SOURCE_PINS.json."
+status:
+  scope: >-
+    Three terminal theorems, twenty-four concrete definitions, and their
+    historical proof dependencies. The full arbitrary-product theorem
+    requires L² closure of the span of Hoeffding components supported on at
+    most two coordinates, with within-support degeneracy. The native finite
+    theorem requires vanishing supported mixed third differences, and the
+    common finite endpoint requires canonical Efron–Stein degree. No
+    unrestricted higher-degree, optimality, or decomposition existence
+    theorem is claimed. Current registry module-port preflight pending.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "ChatGPT multi-agent research workflow"
+      tool_setup: "Lean 4.36.0-rc2, Mathlib, exact source recovery and dependency audit"
+      contribution: "AI-assisted proofs, reproducible archive and Comparator preparation."
+  spend_usd: "subscription-based"
+  notes: "Author-directed AI-assisted research and formalization; no claim of independent human mathematical review."
+fidelity:
+  divergences: >-
+    Historical formal statements and proof code are unchanged up to mechanical
+    Lean module-system headers and import visibility. Challenge independently
+    copies all twenty-four concrete definitions and the precise terminal
+    statements. Solution's wrapper endpoints directly apply the historical
+    theorems. The general degree hypothesis is exactly the source L²-closed
+    Hoeffding span, not every possible informal definition of degree.
+review:
+  status: "self-assessed; successful historical independent kernel replay"
+  reviewers: ["NIGHTFALL AI-assisted verification"]
+  notes: "All three historical jobs succeeded; target isolated registry preflight remains pending."
+alignment:
+  namespace: "Nightfall.Palomar.QuadraticInfluence"
+  statements:
+    - source: "Original finite common-alphabet terminal"
+      lean: "Nightfall.Palomar.QuadraticInfluence.commonFinite"
+      module: "Solution"
+      status: "historical theorem proved; registry Comparator pending"
+      note: "Canonical finite Efron–Stein degree; original-law influence."
+    - source: "Manuscript Theorem 1.1, native heterogeneous finite positive support"
+      lean: "Nightfall.Palomar.QuadraticInfluence.nativeFiniteSupported"
+      module: "Solution"
+      status: "historical theorem proved; registry Comparator pending"
+      note: "Supports zero-probability atoms by restricting premises to positive support."
+    - source: "Manuscript Theorem 1.4, arbitrary probability product"
+      lean: "Nightfall.Palomar.QuadraticInfluence.generalProduct"
+      module: "Solution"
+      status: "historical theorem proved; registry Comparator pending"
+      note: "Arbitrary index cardinality with L²-closed Hoeffding degree."
+acknowledgements: "Lean and Mathlib developers, and AI-assisted research and verification."

@@ -1,0 +1,166 @@
+module
+import Challenge
+import Lean
+
+open Lean Elab Command
+partial def clean : Expr → Expr
+  | .lam _ t b i => .lam Name.anonymous (clean t) (clean b) i
+  | .forallE _ t b i => .forallE Name.anonymous (clean t) (clean b) i
+  | .letE _ t v b n => .letE Name.anonymous (clean t) (clean v) (clean b) n
+  | .mdata _ e => clean e
+  | .app a b => .app (clean a) (clean b)
+  | .proj n i e => .proj n i (clean e)
+  | e => e
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.Palomar.QuadraticInfluence.commonFinite | throwError "missing Nightfall.Palomar.QuadraticInfluence.commonFinite"
+  liftIO <| IO.println ("TYPE Nightfall.Palomar.QuadraticInfluence.commonFinite " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.Palomar.QuadraticInfluence.nativeFiniteSupported | throwError "missing Nightfall.Palomar.QuadraticInfluence.nativeFiniteSupported"
+  liftIO <| IO.println ("TYPE Nightfall.Palomar.QuadraticInfluence.nativeFiniteSupported " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.Palomar.QuadraticInfluence.generalProduct | throwError "missing Nightfall.Palomar.QuadraticInfluence.generalProduct"
+  liftIO <| IO.println ("TYPE Nightfall.Palomar.QuadraticInfluence.generalProduct " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.Observability.ActualProductMergeTower.originalMass | throwError "missing Nightfall.Observability.ActualProductMergeTower.originalMass"
+  liftIO <| IO.println ("TYPE Nightfall.Observability.ActualProductMergeTower.originalMass " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Observability.ActualProductMergeTower.originalMass " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.Observability.ActualProductMergeTower.originalMass"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.Observability.ActualSourceANOVA.merge | throwError "missing Nightfall.Observability.ActualSourceANOVA.merge"
+  liftIO <| IO.println ("TYPE Nightfall.Observability.ActualSourceANOVA.merge " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Observability.ActualSourceANOVA.merge " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.Observability.ActualSourceANOVA.merge"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.Observability.ActualSourceANOVA.condExp | throwError "missing Nightfall.Observability.ActualSourceANOVA.condExp"
+  liftIO <| IO.println ("TYPE Nightfall.Observability.ActualSourceANOVA.condExp " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Observability.ActualSourceANOVA.condExp " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.Observability.ActualSourceANOVA.condExp"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.Observability.ActualSourceANOVA.esComp | throwError "missing Nightfall.Observability.ActualSourceANOVA.esComp"
+  liftIO <| IO.println ("TYPE Nightfall.Observability.ActualSourceANOVA.esComp " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Observability.ActualSourceANOVA.esComp " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.Observability.ActualSourceANOVA.esComp"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.Observability.ActualSourceANOVA.ESDegreeLE | throwError "missing Nightfall.Observability.ActualSourceANOVA.ESDegreeLE"
+  liftIO <| IO.println ("TYPE Nightfall.Observability.ActualSourceANOVA.ESDegreeLE " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Observability.ActualSourceANOVA.ESDegreeLE " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.Observability.ActualSourceANOVA.ESDegreeLE"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.Observability.ActualSourceVarianceEnergy.sourceMean | throwError "missing Nightfall.Observability.ActualSourceVarianceEnergy.sourceMean"
+  liftIO <| IO.println ("TYPE Nightfall.Observability.ActualSourceVarianceEnergy.sourceMean " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Observability.ActualSourceVarianceEnergy.sourceMean " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.Observability.ActualSourceVarianceEnergy.sourceMean"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.Observability.ActualSourceVarianceEnergy.sourceVariance | throwError "missing Nightfall.Observability.ActualSourceVarianceEnergy.sourceVariance"
+  liftIO <| IO.println ("TYPE Nightfall.Observability.ActualSourceVarianceEnergy.sourceVariance " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Observability.ActualSourceVarianceEnergy.sourceVariance " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.Observability.ActualSourceVarianceEnergy.sourceVariance"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.Observability.ActualSourceInfluenceEnergy.sourceInfluence | throwError "missing Nightfall.Observability.ActualSourceInfluenceEnergy.sourceInfluence"
+  liftIO <| IO.println ("TYPE Nightfall.Observability.ActualSourceInfluenceEnergy.sourceInfluence " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.Observability.ActualSourceInfluenceEnergy.sourceInfluence " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.Observability.ActualSourceInfluenceEnergy.sourceInfluence"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.InfinitePiQ2DegreeRetraction.delta | throwError "missing Nightfall.InfinitePiQ2DegreeRetraction.delta"
+  liftIO <| IO.println ("TYPE Nightfall.InfinitePiQ2DegreeRetraction.delta " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.InfinitePiQ2DegreeRetraction.delta " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.InfinitePiQ2DegreeRetraction.delta"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeMass | throwError "missing Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeMass"
+  liftIO <| IO.println ("TYPE Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeMass " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeMass " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeMass"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeMean | throwError "missing Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeMean"
+  liftIO <| IO.println ("TYPE Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeMean " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeMean " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeMean"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeVariance | throwError "missing Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeVariance"
+  liftIO <| IO.println ("TYPE Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeVariance " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeVariance " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeVariance"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeInfluence | throwError "missing Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeInfluence"
+  liftIO <| IO.println ("TYPE Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeInfluence " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeInfluence " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeInfluence"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.InfinitePiQ2NativeSupportedTerminal.NativeSupported | throwError "missing Nightfall.InfinitePiQ2NativeSupportedTerminal.NativeSupported"
+  liftIO <| IO.println ("TYPE Nightfall.InfinitePiQ2NativeSupportedTerminal.NativeSupported " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.InfinitePiQ2NativeSupportedTerminal.NativeSupported " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.InfinitePiQ2NativeSupportedTerminal.NativeSupported"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.InfinitePiQ2NativeSupportedTerminal.NativeSupportedDegreeTwo | throwError "missing Nightfall.InfinitePiQ2NativeSupportedTerminal.NativeSupportedDegreeTwo"
+  liftIO <| IO.println ("TYPE Nightfall.InfinitePiQ2NativeSupportedTerminal.NativeSupportedDegreeTwo " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.InfinitePiQ2NativeSupportedTerminal.NativeSupportedDegreeTwo " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.InfinitePiQ2NativeSupportedTerminal.NativeSupportedDegreeTwo"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.InfinitePiQ2Density.sourceL2Variance | throwError "missing Nightfall.InfinitePiQ2Density.sourceL2Variance"
+  liftIO <| IO.println ("TYPE Nightfall.InfinitePiQ2Density.sourceL2Variance " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.InfinitePiQ2Density.sourceL2Variance " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.InfinitePiQ2Density.sourceL2Variance"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.InfinitePiQ2InfluenceStability.sourceOtherIndices | throwError "missing Nightfall.InfinitePiQ2InfluenceStability.sourceOtherIndices"
+  liftIO <| IO.println ("TYPE Nightfall.InfinitePiQ2InfluenceStability.sourceOtherIndices " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.InfinitePiQ2InfluenceStability.sourceOtherIndices " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.InfinitePiQ2InfluenceStability.sourceOtherIndices"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.InfinitePiQ2InfluenceStability.sourceOtherSigma | throwError "missing Nightfall.InfinitePiQ2InfluenceStability.sourceOtherSigma"
+  liftIO <| IO.println ("TYPE Nightfall.InfinitePiQ2InfluenceStability.sourceOtherSigma " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.InfinitePiQ2InfluenceStability.sourceOtherSigma " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.InfinitePiQ2InfluenceStability.sourceOtherSigma"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.InfinitePiQ2InfluenceStability.sourceOtherProjection | throwError "missing Nightfall.InfinitePiQ2InfluenceStability.sourceOtherProjection"
+  liftIO <| IO.println ("TYPE Nightfall.InfinitePiQ2InfluenceStability.sourceOtherProjection " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.InfinitePiQ2InfluenceStability.sourceOtherProjection " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.InfinitePiQ2InfluenceStability.sourceOtherProjection"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.InfinitePiQ2InfluenceStability.sourceCoordinateResidual | throwError "missing Nightfall.InfinitePiQ2InfluenceStability.sourceCoordinateResidual"
+  liftIO <| IO.println ("TYPE Nightfall.InfinitePiQ2InfluenceStability.sourceCoordinateResidual " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.InfinitePiQ2InfluenceStability.sourceCoordinateResidual " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.InfinitePiQ2InfluenceStability.sourceCoordinateResidual"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.InfinitePiQ2InfluenceStability.sourceCoordinateInfluence | throwError "missing Nightfall.InfinitePiQ2InfluenceStability.sourceCoordinateInfluence"
+  liftIO <| IO.println ("TYPE Nightfall.InfinitePiQ2InfluenceStability.sourceCoordinateInfluence " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.InfinitePiQ2InfluenceStability.sourceCoordinateInfluence " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.InfinitePiQ2InfluenceStability.sourceCoordinateInfluence"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.InfinitePiQ2HoeffdingDegree.coordSigma | throwError "missing Nightfall.InfinitePiQ2HoeffdingDegree.coordSigma"
+  liftIO <| IO.println ("TYPE Nightfall.InfinitePiQ2HoeffdingDegree.coordSigma " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.InfinitePiQ2HoeffdingDegree.coordSigma " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.InfinitePiQ2HoeffdingDegree.coordSigma"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.InfinitePiQ2HoeffdingDegree.HoeffdingComponent | throwError "missing Nightfall.InfinitePiQ2HoeffdingDegree.HoeffdingComponent"
+  liftIO <| IO.println ("TYPE Nightfall.InfinitePiQ2HoeffdingDegree.HoeffdingComponent " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.InfinitePiQ2HoeffdingDegree.HoeffdingComponent " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.InfinitePiQ2HoeffdingDegree.HoeffdingComponent"
+run_cmd do
+  let some ci := (← getEnv).find? `Nightfall.InfinitePiQ2HoeffdingDegree.HoeffdingDegreeLeTwo | throwError "missing Nightfall.InfinitePiQ2HoeffdingDegree.HoeffdingDegreeLeTwo"
+  liftIO <| IO.println ("TYPE Nightfall.InfinitePiQ2HoeffdingDegree.HoeffdingDegreeLeTwo " ++ (repr ci.levelParams).pretty ++ " " ++ (repr (clean ci.type)).pretty)
+  match ci with
+  | .defnInfo d => liftIO <| IO.println ("VALUE Nightfall.InfinitePiQ2HoeffdingDegree.HoeffdingDegreeLeTwo " ++ (repr (clean d.value)).pretty)
+  | _ => throwError "not definition Nightfall.InfinitePiQ2HoeffdingDegree.HoeffdingDegreeLeTwo"

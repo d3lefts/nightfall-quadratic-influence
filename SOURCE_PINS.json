@@ -1,0 +1,603 @@
+{
+  "historical_commit": "4648e6da919b0fc1da91d47480cddc45c424233a",
+  "original_lean_toolchain": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib_commit": "9d581dfff2e41de989072ea63abf3daf69311520",
+  "transformation": "module header, public imports, @[expose] public section; otherwise exact original bytes",
+  "modules": {
+    "InfinitePiQ2HoeffdingDegree": {
+      "path": "research/nightfall/formalization/universal/InfinitePiQ2HoeffdingDegree.lean",
+      "sha": "37673af7af8f0f0d7a2c2d3ae272842c87a167cd",
+      "source_sha256": "bbf81948611235cacb0ce9bd98d656e7dfad8e28058583f6633b6fbf73105b60"
+    },
+    "InfinitePiQ2NativeSupportedTerminal": {
+      "path": "research/nightfall/formalization/universal/InfinitePiQ2NativeSupportedTerminal.lean",
+      "sha": "13205ce8ab03d16ae79cefad4fcd962241ab35a8",
+      "source_sha256": "9b854bd87e24bbdc15e63ef4adf2ed32ca649298139800a9011bac47f1e5aa5a"
+    },
+    "ActualSourceQ223802Terminal": {
+      "path": "research/nightfall/formalization/observability/ActualSourceQ223802Terminal.lean",
+      "sha": "eb9d1422f14f0f742fa79e7424c269ab83b22ba2",
+      "source_sha256": "cd8e646b53074143557ceca54180f79ae3993d90a6343503fc509c0094c9ddff"
+    },
+    "InfinitePiQ2UnconditionalTerminal": {
+      "path": "research/nightfall/formalization/universal/InfinitePiQ2UnconditionalTerminal.lean",
+      "sha": "837b6066d1dfc1c6b7b294434542555e1d87a817",
+      "source_sha256": "75b73bc7989bfced714e99d8fe699cdd71a6c087da85ba2788a88a76ae5f62f2"
+    },
+    "InfinitePiQ2NativeHeterogeneousTerminal": {
+      "path": "research/nightfall/formalization/universal/InfinitePiQ2NativeHeterogeneousTerminal.lean",
+      "sha": "b1e9f129b5636cbe5132f0c77baa65ef39149eca",
+      "source_sha256": "257dc5d0c83e02bb26e662dec7cb696f28f1c32b2a8ae699431a9e8abaaa7ceb"
+    },
+    "InfinitePiQ2FiniteSupportedTerminal": {
+      "path": "research/nightfall/formalization/universal/InfinitePiQ2FiniteSupportedTerminal.lean",
+      "sha": "d361023a0ae311ce2ed3b83d828f2e42ef49c94f",
+      "source_sha256": "804f90f6d047fd258b4c67c4f23a06228c6211e60d5a5988f8fef4e094e67460"
+    },
+    "ActualSourceQ223802Local": {
+      "path": "research/nightfall/formalization/observability/ActualSourceQ223802Local.lean",
+      "sha": "831f7b3c0555a08eaf65cb0a5899704dc1028df8",
+      "source_sha256": "b7407bbbe124be0ac564f2fba4f9da6a2a465a3e9d5851d78d6f99bf6f910974"
+    },
+    "ActualSourceIntegratedSharp": {
+      "path": "research/nightfall/formalization/observability/ActualSourceIntegratedSharp.lean",
+      "sha": "ab93a82535a325851188f0f01c6a98450a41ff5d",
+      "source_sha256": "76d36b1a4d8da1f3c42b8426df2d83bb198bc11dd6cb55c67f67aa4b8d00c406"
+    },
+    "InfinitePiQ2CellAverage": {
+      "path": "research/nightfall/formalization/universal/InfinitePiQ2CellAverage.lean",
+      "sha": "5cba0ae2e5c855a681d44ae4ed4fca8515940d2f",
+      "source_sha256": "7206bcf38006e1a87d2d50e71a391e9c3163243658ca039abf3036ce818d0740"
+    },
+    "InfinitePiQ2FiniteCellDensity": {
+      "path": "research/nightfall/formalization/universal/InfinitePiQ2FiniteCellDensity.lean",
+      "sha": "3cefdbefb7b950e455f937d0c136f0ebd6260252",
+      "source_sha256": "37afb778dddc4af4e68937ce2cfc90f2d89dcc8069d5aa1997410014463e5eb5"
+    },
+    "InfinitePiQ2TaggedSourceTransport": {
+      "path": "research/nightfall/formalization/universal/InfinitePiQ2TaggedSourceTransport.lean",
+      "sha": "b371d3fb82012b6d4a2c9b2d296a8ec08a868b0b",
+      "source_sha256": "7a10fe36a98ab9c7ad50245f2b3d4cf3a2bbf32ea29174130c0f999bd084aa37"
+    },
+    "InfinitePiQ2FiniteDegreeBridge": {
+      "path": "research/nightfall/formalization/universal/InfinitePiQ2FiniteDegreeBridge.lean",
+      "sha": "ec2bc7f6f3afac3b031606568fbbfdcbc20651c4",
+      "source_sha256": "f60922c3ac38340a6b00a93abb9a2bc386e036276bef3a87f355a5a39e9bb47c"
+    },
+    "InfinitePiQ2ZeroCellSourceInvariance": {
+      "path": "research/nightfall/formalization/universal/InfinitePiQ2ZeroCellSourceInvariance.lean",
+      "sha": "d6f81bd98c716196ef0d61dadedbc3994a4d0d50",
+      "source_sha256": "640f4a4fbc90523d1f6ebd388ed31aa196ef82da42573d248e1c15c0aa6179a5"
+    },
+    "ActualSourceQ2128Terminal": {
+      "path": "research/nightfall/formalization/observability/ActualSourceQ2128Terminal.lean",
+      "sha": "be25abf9acaa93fe0a5769b630d09cf948e79da1",
+      "source_sha256": "49b95f67621a3dd5b9eb60b2c3e574fc57e228a576eb0a91f289bdbcaf17f249"
+    },
+    "ShiftedC23802Scalar": {
+      "path": "research/nightfall/formalization/observability/ShiftedC23802Scalar.lean",
+      "sha": "f461b20a397df043461a63709d894470c37f054c",
+      "source_sha256": "add9632e6e9279e3777e8033821b9d10ba253ed11420945c500be865a2652d01"
+    },
+    "ActualSourceIntegratedSections": {
+      "path": "research/nightfall/formalization/observability/ActualSourceIntegratedSections.lean",
+      "sha": "35da725a8282c17a768b7fe6ca278fb79b225620",
+      "source_sha256": "779eb8b894ce4df82d8b9017d5eda3109aab773a9b0f89803d2f25d5c8e23e97"
+    },
+    "ActualSourceDegreeTwoSections": {
+      "path": "research/nightfall/formalization/observability/ActualSourceDegreeTwoSections.lean",
+      "sha": "81e9a5deac8bd680567b70bc37170e153e3a5aab",
+      "source_sha256": "8abcc207e6814845803750ec527d67461ec968033cf9ccfda8bbb9089c230ffe"
+    },
+    "ActualSourceSectionBudgetSharp": {
+      "path": "research/nightfall/formalization/observability/ActualSourceSectionBudgetSharp.lean",
+      "sha": "be893ad1b5845de194945690621636af8aee5761",
+      "source_sha256": "f3d90bc834c09b91e2594d65ab73393a79e559f93d1b186a6df9a4dacdf70781"
+    },
+    "InfinitePiQ2ConditionalSourceTest": {
+      "path": "research/nightfall/formalization/universal/InfinitePiQ2ConditionalSourceTest.lean",
+      "sha": "ce819ddb0796a266a8a9842c7205623d58c602d1",
+      "source_sha256": "1160be50639d1d0621d0ec7a0c87139bb0dc674d1cfe2e0796cff7184e35788d"
+    },
+    "InfinitePiQ2EventualTerminal": {
+      "path": "research/nightfall/formalization/universal/InfinitePiQ2EventualTerminal.lean",
+      "sha": "87c350d7f5a350494347ea11451cfed2bfe494b6",
+      "source_sha256": "83c1b398fd7af0cc0da9db4e167f62a6d1444cb05f0029d694bd6132784c40c1"
+    },
+    "InfinitePiQ2Density": {
+      "path": "research/nightfall/formalization/universal/InfinitePiQ2Density.lean",
+      "sha": "aa9a7f631bcb2f1a60cf3592e08d33a64940ca9a",
+      "source_sha256": "e651d809913dc3b426c6aafef3cde3a850841a8680f95af643b6cfc536121f15"
+    },
+    "InfinitePiQ2HeterogeneousAlphabet": {
+      "path": "research/nightfall/formalization/universal/InfinitePiQ2HeterogeneousAlphabet.lean",
+      "sha": "2fc2e12afbbaa84af15d73b9839d06c715f41358",
+      "source_sha256": "aca2e7c756797a08661b7f5bfbe131844e57f85b098db035fa1e2c0be41b58f8"
+    },
+    "ActualProductMergeTower": {
+      "path": "research/nightfall/formalization/observability/ActualProductMergeTower.lean",
+      "sha": "6d82e5865a9b7cd4a78c2ef0d55003e681dd462f",
+      "source_sha256": "009a970c387b5ecb9f171eba6b88c7e62ff28037ef906125a3adcab58bf4c7b5"
+    },
+    "ActualSourceANOVA": {
+      "path": "research/nightfall/formalization/observability/ActualSourceANOVA.lean",
+      "sha": "29e98f82d8fe57497fc5d88b34cb7ea045146340",
+      "source_sha256": "a99c4e7dd3ef684e6009774919c10ae5e78d859d33bcc0da8a2671a68ccd45a4"
+    },
+    "InfinitePiQ2DegreeRetraction": {
+      "path": "research/nightfall/formalization/universal/InfinitePiQ2DegreeRetraction.lean",
+      "sha": "d7f5b66017ab0ec23f2283e6fd72d4adbb80cd22",
+      "source_sha256": "00aa56533b446d4b9bee1c93fe75502324f75ebffb1d92eb365534cb1ad79013"
+    },
+    "ActualSourceInfluenceEnergy": {
+      "path": "research/nightfall/formalization/observability/ActualSourceInfluenceEnergy.lean",
+      "sha": "8c80369fc9c21cb26c66cf1160e97392d3d8a59b",
+      "source_sha256": "535b56d878e95c2c3c26104d7c5229b5372e3d344b2de6e67d23700d2122e216"
+    },
+    "InfinitePiQ2FiniteSupportRepair": {
+      "path": "research/nightfall/formalization/universal/InfinitePiQ2FiniteSupportRepair.lean",
+      "sha": "0ef04eae9c92f18ae6da2d8382f178307585609e",
+      "source_sha256": "7e6f49b73aa50c22708908d596134f59da9d255d491a8770f5064649cab69544"
+    },
+    "ActualSourceQ2364Terminal": {
+      "path": "research/nightfall/formalization/observability/ActualSourceQ2364Terminal.lean",
+      "sha": "5263d9da1ec2f12fbc8986c3698859faedb390a3",
+      "source_sha256": "13227ca333308d163614be7e89aa1389bfa723986e4a5dd29b6ba9771512c3da"
+    },
+    "ShiftedOwnerScalarMoments": {
+      "path": "research/nightfall/formalization/observability/ShiftedOwnerScalarMoments.lean",
+      "sha": "86b3bb79897336d7643be9a24cfe93f0260a55f6",
+      "source_sha256": "40fb21a423f6787004552b1fa0c499644ac2476ecc1bff0352e8ed6477bfcb98"
+    },
+    "ShiftedHilbertManyIncrement": {
+      "path": "research/nightfall/formalization/q2_shifted/ShiftedHilbertManyIncrement.lean",
+      "sha": "981213d9df3d6291b609982cb0e99befd8b177c0",
+      "source_sha256": "28355f7476ec5b7b7600bc42635bb0824dd205cec756026f06c625b56160fe6e"
+    },
+    "ShiftedOwnerSourceJensen": {
+      "path": "research/nightfall/formalization/q2_shifted/ShiftedOwnerSourceJensen.lean",
+      "sha": "5fa819b6ce31e84ecdcefeb396bda455b06e4aca",
+      "source_sha256": "3b15de83717814994d8120497cb5da3a1d300787a073cc7f104e734702e67f23"
+    },
+    "QuadraticActualMomentEndpoint": {
+      "path": "research/nightfall/formalization/observability/QuadraticActualMomentEndpoint.lean",
+      "sha": "8c082afa9a9bb518eeafab7d86fa85709757b5c2",
+      "source_sha256": "c1dc34d9ad598177080e41137336c3cf6532029bceda598cc3c32e373f8301df"
+    },
+    "ShiftedC23802Bernstein": {
+      "path": "research/nightfall/formalization/observability/ShiftedC23802Bernstein.lean",
+      "sha": "bfdb5236ac512e813d291e4f59dd10344ff08d98",
+      "source_sha256": "ab3398507a206ce06876cc047df360cb80160ea8d3a7252e9cf7432d3c160091"
+    },
+    "ActualSourceDegreeTwoAllDimensions": {
+      "path": "research/nightfall/formalization/observability/ActualSourceDegreeTwoAllDimensions.lean",
+      "sha": "2f2bf6e77086543a8f828856b82a97b8f9190b54",
+      "source_sha256": "05714f1306bbfa35ba348b7cfc257230a2a7d13939cf2bdb13b43f78ae43a9fd"
+    },
+    "ActualSourceSectionBudgetEight": {
+      "path": "research/nightfall/formalization/observability/ActualSourceSectionBudgetEight.lean",
+      "sha": "b730d2867cd426368a120a2e4aa51899458ebf82",
+      "source_sha256": "90556d79fb1f9d968c3c80fb799cbe4b1fefff9a54e497435afee70b775db01f"
+    },
+    "QuadraticSectionSharp": {
+      "path": "research/nightfall/formalization/observability/QuadraticSectionSharp.lean",
+      "sha": "2a6a4b7ebfe93a864b19e238f6bad08c0c04e557",
+      "source_sha256": "cbb1f9801785cbf2d5733f96ead29545cb9ce9d1bb6d8f0aef508be75d719bed"
+    },
+    "InfinitePiQ2OriginalIndependence": {
+      "path": "research/nightfall/formalization/universal/InfinitePiQ2OriginalIndependence.lean",
+      "sha": "4fdabf7ad301d0d85df79df9a7aa7d3a7116288a",
+      "source_sha256": "60c6d0e100cf1e557d67a4bfd306dfecad422ac756c587b320005fb41ffa5b8d"
+    },
+    "InfinitePiQ2Limit": {
+      "path": "research/nightfall/formalization/universal/InfinitePiQ2Limit.lean",
+      "sha": "550b5f0596b1e0d81e2516c12f9df1d3c18c13b1",
+      "source_sha256": "3f630ec8cb4e37d8186ddad2501fb0040a806c233648aa3aaae7e34be53070c1"
+    },
+    "ActualProductSoftNoise": {
+      "path": "research/nightfall/formalization/observability/ActualProductSoftNoise.lean",
+      "sha": "113f90fc03e8db5ed716dfa098ddfcbb02d3974b",
+      "source_sha256": "3112bfeadd226027eeb853c5ec98c0ac0cceb0e198c794475d0db9a4bddfaf58"
+    },
+    "ActualSourceVarianceEnergy": {
+      "path": "research/nightfall/formalization/observability/ActualSourceVarianceEnergy.lean",
+      "sha": "8e3442be9314b345b1d8a1a816a658dd59bab27b",
+      "source_sha256": "fcaf3312b9a8fcb738a241ebf7d61f25c0c6cf1645ac9fc4862e4d7a6102a1eb"
+    },
+    "ActualSourceQ2625Cubic": {
+      "path": "research/nightfall/formalization/observability/ActualSourceQ2625Cubic.lean",
+      "sha": "5cee37be225b387ee937db7239025b1c8f5f144f",
+      "source_sha256": "9b61d763e445291688cb67e1da28fa241fefa1275e26fc749b0b2342ec9204d5"
+    },
+    "ActualSourceQ2CoupledTerminalGate": {
+      "path": "research/nightfall/formalization/observability/ActualSourceQ2CoupledTerminalGate.lean",
+      "sha": "af4517c080853513c45d1f5ebc2f35081cf27758",
+      "source_sha256": "8f5d491bc0918f94ae8c8505ea4121dce98ad38bc3df68c6870b04d8c5104fee"
+    },
+    "ActualSourceQ2SharpAdditiveFinal": {
+      "path": "research/nightfall/formalization/observability/ActualSourceQ2SharpAdditiveFinal.lean",
+      "sha": "947cde7b310232e421b92cc987bbe23299be7c0c",
+      "source_sha256": "e18c07e89ed11f763524f4c36bd2d00d996eb13def3f6b6ae9c8cdd832c72d42"
+    },
+    "ActualSourceQ2EnergyDualSource": {
+      "path": "research/nightfall/formalization/observability/ActualSourceQ2EnergyDualSource.lean",
+      "sha": "86c52abfab006998897d74c69e25555702c849c7",
+      "source_sha256": "4c4b6ca9db5a25617c1a3ade07b1fde325d36f4cf8747562face6a3e4dc31f58"
+    },
+    "Q2589ScalarSite": {
+      "path": "research/nightfall/formalization/observability/Q2589ScalarSite.lean",
+      "sha": "9df02e0cdf48179ec35d1c073d7b3c7c2b4e96e0",
+      "source_sha256": "c3d184d179aaa71e45e474a0fb48f90c8abb229f3e92f17205da6463be703780"
+    },
+    "Q2FlexibleSectionScalar": {
+      "path": "research/nightfall/formalization/observability/Q2FlexibleSectionScalar.lean",
+      "sha": "4a0bdd92f9dd96f7b24a0a150f6b4d8563f6c361",
+      "source_sha256": "1a28e6b672a916cf62444598c488d339401024f3f92d315aac3cee23af7c0d28"
+    },
+    "ActualSourceIntegratedFive": {
+      "path": "research/nightfall/formalization/observability/ActualSourceIntegratedFive.lean",
+      "sha": "5d336f6ac5bc7ea06d1b5f61eb7690c584538755",
+      "source_sha256": "df6bd6af6f2e4d0d30319df39a4aae3c871780dfb6ca33d148522c4021702047"
+    },
+    "ShiftedOwnerScalar": {
+      "path": "research/nightfall/formalization/observability/ShiftedOwnerScalar.lean",
+      "sha": "84bf1482cf8a1a249b99822e5ef3b62d2189d858",
+      "source_sha256": "b6e9dc94e79185205728319d72750f28a3285ee36d4f5e50d61df6a36a8110b7"
+    },
+    "ShiftedHilbertTwoIncrement": {
+      "path": "research/nightfall/formalization/q2_shifted/ShiftedHilbertTwoIncrement.lean",
+      "sha": "20ab257715266898c0f237279c065f93a6cb84fe",
+      "source_sha256": "4ef49b8831681b260d92e4e47334294496b1cd0482676b4442bf7a1ac6adde2d"
+    },
+    "ActualSourceOwnedProjectedMomentJensen": {
+      "path": "research/nightfall/formalization/observability/ActualSourceOwnedProjectedMomentJensen.lean",
+      "sha": "98e7b2d29b19b1ab0fe2c75d3815aefb981e2d19",
+      "source_sha256": "07eeaa429a0b7ecbffe3456db08b74029272eab3ebadba08e455853625786a74"
+    },
+    "HilbertManyIncrementMoment": {
+      "path": "research/nightfall/formalization/observability/HilbertManyIncrementMoment.lean",
+      "sha": "2f4b957c0358c026b01cc7161e4f85b634393214",
+      "source_sha256": "0fe9d643dd1a41a2468c6e278f3c3ff0afced77d3fe182fac469b62ad2dabcfe"
+    },
+    "QuadraticEndpointInterpolation": {
+      "path": "research/nightfall/formalization/observability/QuadraticEndpointInterpolation.lean",
+      "sha": "610fbfbe1c785d795051b8c27f93cbab719c3457",
+      "source_sha256": "31ba210f7ac788381b71a5abb52f7e9128386890dcb4b3b6b4ebd89eff8e7abe"
+    },
+    "QuadraticRealizedRangeBudget": {
+      "path": "research/nightfall/formalization/observability/QuadraticRealizedRangeBudget.lean",
+      "sha": "bc3ec344bb47426a9db0508893f8588e7a5d8ea2",
+      "source_sha256": "abc107e1e224f4b7fea6789158f7a233025ff37858482f45e62be6f8a168df67"
+    },
+    "QuadraticBernoulliSharp": {
+      "path": "research/nightfall/formalization/observability/QuadraticBernoulliSharp.lean",
+      "sha": "6e0f6a8aaaad950e00f9839cbfa194f5de201c0d",
+      "source_sha256": "9946cd159c43e19ca99af1ffd5012e97b6f98fb245665b543a9b15a0c693f9d0"
+    },
+    "InfinitePiQ2InfluenceStability": {
+      "path": "research/nightfall/formalization/universal/InfinitePiQ2InfluenceStability.lean",
+      "sha": "36632df228871b892e9e9fad3583d17ebde5ff90",
+      "source_sha256": "a78782f6a0a5f1d4da8ee3bf6c0d023ae26116104ee216f83a04f80a9e7982e0"
+    },
+    "ActualProductHilbertJensen": {
+      "path": "research/nightfall/formalization/observability/ActualProductHilbertJensen.lean",
+      "sha": "bdd68ff7f876092f1f4755ca0e0129280c571f17",
+      "source_sha256": "198ed8de8d21ddd88dfa780348f69b09c897c62f58e066b2818cc787464355bb"
+    },
+    "ActualSourceOrthogonality": {
+      "path": "research/nightfall/formalization/observability/ActualSourceOrthogonality.lean",
+      "sha": "70cb80a9cc4651affbdc5d29f8bb49fc9bb4ee4f",
+      "source_sha256": "9478fb65f09a6ff254854508a9f691951170abb255544aa65bc9808cd0d0a4aa"
+    },
+    "ActualSourceOwnedFourthClosure": {
+      "path": "research/nightfall/formalization/observability/ActualSourceOwnedFourthClosure.lean",
+      "sha": "310ed009a82912d522b63b9ab69aab826b169c0e",
+      "source_sha256": "b4cbb7bc688811f58f4270f93cd5c64a448a6d7b8edd46aba6ff60a3b91c54af"
+    },
+    "Q2625GoldenTrade": {
+      "path": "research/nightfall/formalization/observability/Q2625GoldenTrade.lean",
+      "sha": "cb48fc4b2c43313d49d97ef3d48dde53a23c9a11",
+      "source_sha256": "02e8163793ae609fff37b4fc6eca7dc4353cbaa6c7860fe3d9d619422e20137d"
+    },
+    "Q2625ScalarEnvelope": {
+      "path": "research/nightfall/formalization/observability/Q2625ScalarEnvelope.lean",
+      "sha": "fba1b5155d9f4aa369778ea88389089a2d760580",
+      "source_sha256": "f44e9c45d00b1e773c7a1935d4480913bc4e0f7eecff4dad1c42f277dc07d466"
+    },
+    "ActualSourceOwnedFirstMomentCap": {
+      "path": "research/nightfall/formalization/observability/ActualSourceOwnedFirstMomentCap.lean",
+      "sha": "056f7c6b9b6313643fe206b719bae108073f113b",
+      "source_sha256": "cf41810c9f9ffe2161f25d0825ebc6e950b08fad8efa0bd8e749817227543a20"
+    },
+    "ActualSourceQ2CoupledScalarClosure": {
+      "path": "research/nightfall/formalization/observability/ActualSourceQ2CoupledScalarClosure.lean",
+      "sha": "ddf285067db12026d3de107319934f016cd09390",
+      "source_sha256": "c97f1bd5a44d96c016b463567035102a747d771a7b1c8992481717ae798bd7ce"
+    },
+    "ActualSourceQ2CompositionGate": {
+      "path": "research/nightfall/formalization/observability/ActualSourceQ2CompositionGate.lean",
+      "sha": "54f81787b12324a0dec63d617362caeb24f954e9",
+      "source_sha256": "afa09f72180bc7640afbf199086bf5b4ef4417284c9a870acf3f8724b14fb257"
+    },
+    "ActualSourceQ2SharpAdditiveSource": {
+      "path": "research/nightfall/formalization/observability/ActualSourceQ2SharpAdditiveSource.lean",
+      "sha": "c5192ac7a0fdf46a1edcafff07ebf79678643f1a",
+      "source_sha256": "1d5b37763bfb2108ef9b9a3080ca512fcd83a8fdd7a68dab3c455db61ee22bc8"
+    },
+    "ActualSourceOwnedInfluence": {
+      "path": "research/nightfall/formalization/observability/ActualSourceOwnedInfluence.lean",
+      "sha": "6faead71a0ea88530c7b397e54f145fc81bb116c",
+      "source_sha256": "231ecd2b1da66107eef0ae3b1138e89228f893a1a58e5071635a18ae1ad0d9ce"
+    },
+    "ActualSourcePairEnergyBridge": {
+      "path": "research/nightfall/formalization/observability/ActualSourcePairEnergyBridge.lean",
+      "sha": "52de2e1955aa3a77f98d1242b13828fc79401ddd",
+      "source_sha256": "cb2609a3c174a0aa91a636058ef7698e6ed034baec0a3536032f4d70316a42c0"
+    },
+    "ActualSourceSectionBudgetFive": {
+      "path": "research/nightfall/formalization/observability/ActualSourceSectionBudgetFive.lean",
+      "sha": "7fc6f6771aedebd8cf80c0d8fd6db50638edb208",
+      "source_sha256": "5f47ec8f6ca261edb7c0acd1e2e5b7e2e481a2aa331160c2f74254f15085b08e"
+    },
+    "ShiftedHilbertOddTerm": {
+      "path": "research/nightfall/formalization/q2_shifted/ShiftedHilbertOddTerm.lean",
+      "sha": "33d45b8639be35fce2a78dde3ac3b8d616ab16de",
+      "source_sha256": "493c89c634100f3c855927c8cc9afc22651b437d9f540bddb33361f20420b00a"
+    },
+    "ActualSourceOwnedSectionNorm": {
+      "path": "research/nightfall/formalization/observability/ActualSourceOwnedSectionNorm.lean",
+      "sha": "1e72c7f0dabac9e324081e40ad21195ce28309fb",
+      "source_sha256": "781fc019f062fd7eff3a2efa21b54552674d54db003cc207fa73f02a90463048"
+    },
+    "ActualSourceProjectedPairJensen": {
+      "path": "research/nightfall/formalization/observability/ActualSourceProjectedPairJensen.lean",
+      "sha": "64b0547ce0bd84d785a751bc93b8ddd0f4b249dd",
+      "source_sha256": "0d261308f748e3287894722893874e9df752ab90ceb6c4c6a4a1b27c5cc0318f"
+    },
+    "HilbertTwoIncrementMoment": {
+      "path": "research/nightfall/formalization/observability/HilbertTwoIncrementMoment.lean",
+      "sha": "b2930db79589a9e257e3b151b4d4ae174c4adb1e",
+      "source_sha256": "e8958e46baa6afa0be946f75848555177d12dcc23fc227e036f7f7238c1c36a7"
+    },
+    "QuadraticOscillationBound": {
+      "path": "research/nightfall/formalization/observability/QuadraticOscillationBound.lean",
+      "sha": "fcc1231c67810989ebf55a819ddf53951194766c",
+      "source_sha256": "2c1db79e97a554ef83146719ce883da6dbbb8fcc1cecdecdabb7638ef7bf9da2"
+    },
+    "QuadraticBernoulliIdentity": {
+      "path": "research/nightfall/formalization/observability/QuadraticBernoulliIdentity.lean",
+      "sha": "de68fb4c7c86448ef8c930a36abd76945b6d33f5",
+      "source_sha256": "d173bccd6c9f656aa2ba94eaa30ed39d093db168fd280415a931bf77e07fc303"
+    },
+    "QuadraticSwitchDifferenceTen": {
+      "path": "research/nightfall/formalization/observability/QuadraticSwitchDifferenceTen.lean",
+      "sha": "dfcf5c0fdb53a4730cd2f9672f04e0990d582973",
+      "source_sha256": "1286c589ef9a35cd2c1590fc15aa6040a352ff6d5e819369c682c39bc74194e8"
+    },
+    "ActualSourceCentered": {
+      "path": "research/nightfall/formalization/observability/ActualSourceCentered.lean",
+      "sha": "c90cf2a8ba8ecf165901ddb0396eea0d0961da1a",
+      "source_sha256": "d2fb6824539403aae397fc730366e6dd67a4f35d7bd2035b5fcca81864ad163e"
+    },
+    "ActualSourceOwnerOrientation": {
+      "path": "research/nightfall/formalization/observability/ActualSourceOwnerOrientation.lean",
+      "sha": "3ea259ca99ff1aa63db23986a6d536a9baf77162",
+      "source_sha256": "f9f55074feac2dbb61a3535bf1872a850d628af6a8816fdb7a777859d4211122"
+    },
+    "Q2625Golden": {
+      "path": "research/nightfall/formalization/observability/Q2625Golden.lean",
+      "sha": "4b53e815eaae2cfff7f8041373af4d4f5d69bcd7",
+      "source_sha256": "bcb4020d97098f67989f0069b3dc61f449fa7d539ac1a94d7aaf210492f3b795"
+    },
+    "ActualSourceSingletonEnergyBridge": {
+      "path": "research/nightfall/formalization/observability/ActualSourceSingletonEnergyBridge.lean",
+      "sha": "28678ad57c7f56bd319f0845341df235273e3dba",
+      "source_sha256": "9ce2398d66d6352054b6b18a534ba14d8f37ad988c9526b083a64d9f4064b46c"
+    },
+    "ActualProductQ2ScalarClosure": {
+      "path": "research/nightfall/formalization/observability/ActualProductQ2ScalarClosure.lean",
+      "sha": "bcaa20c3cae5ab466c924903603b49e63d3e8071",
+      "source_sha256": "3326ca96d2d20ea809a969386252dad6784ea97f809ede2cb673a86cc6b63a5d"
+    },
+    "ActualSourceQ2SharpAdditive": {
+      "path": "research/nightfall/formalization/observability/ActualSourceQ2SharpAdditive.lean",
+      "sha": "27041ca837a8982fdd4203b16acce4695945d123",
+      "source_sha256": "cc503125d61ab54b048cd451474c59ce8088ee66c27f310854e55ecf540c302b"
+    },
+    "ActualSourceOwnedGraph": {
+      "path": "research/nightfall/formalization/observability/ActualSourceOwnedGraph.lean",
+      "sha": "ba0ff9cb851bd190dde5f22ec69414e0251e3602",
+      "source_sha256": "63d207ce29f04978174f2910027e81bd9aed15a4c0902f78222e6b6d60908514"
+    },
+    "ActualSourceFinitePairMoment": {
+      "path": "research/nightfall/formalization/observability/ActualSourceFinitePairMoment.lean",
+      "sha": "c4df489bb16d021b76b83da005b406a796621a4f",
+      "source_sha256": "ccd7e4b7e9565d283e9f62692b2a3591f50c94d49d86f68466122ffb10eb1521"
+    },
+    "ActualSourceCanonicalIdentification": {
+      "path": "research/nightfall/formalization/observability/ActualSourceCanonicalIdentification.lean",
+      "sha": "667fbf26849482cfb370e1fdad86f41d78363c5e",
+      "source_sha256": "13ef5128200fa05ffd28a2fe18f8882e3e2f6c2e58ebf82cf06c671412e968d6"
+    },
+    "ActualProductPairSector": {
+      "path": "research/nightfall/formalization/observability/ActualProductPairSector.lean",
+      "sha": "ad84f85c93074654783d67d2016283b183c27203",
+      "source_sha256": "92947056e20c3ef6d1c4c5eb4a8c182ff79fd991327097811149887beb92b031"
+    },
+    "QuadraticSectionTen": {
+      "path": "research/nightfall/formalization/observability/QuadraticSectionTen.lean",
+      "sha": "1aa6f1a8f7466b73d5030b1f71e18676c37b853a",
+      "source_sha256": "b969ef34552ac6f2e0cfb76ed986f4804d3065e42fdd96f2fb3e49584cdcfda5"
+    },
+    "ActualSourceOwnedMomentEnergy": {
+      "path": "research/nightfall/formalization/observability/ActualSourceOwnedMomentEnergy.lean",
+      "sha": "2846cea100e017c20fca0ec1c6a8f64109919b32",
+      "source_sha256": "be04de76c377f90d45040fb188f0f7f0dbf6a0a5044667127bebf428a00fd996"
+    },
+    "ActualSourceProjectedJensen": {
+      "path": "research/nightfall/formalization/observability/ActualSourceProjectedJensen.lean",
+      "sha": "5013aaa72ef9e8b7ee6c32e9ed9eb4fec325494c",
+      "source_sha256": "011b7e04f653b6570220df7095a5e579aa2a89b04512b21781f8f799a7b7e607"
+    },
+    "ActualSourceQuadraticSupportSum": {
+      "path": "research/nightfall/formalization/observability/ActualSourceQuadraticSupportSum.lean",
+      "sha": "016e93987037e6a48344623e2b416f66423f1c07",
+      "source_sha256": "e880dbdd0749eccbe7384d0ff1703b4853280581e25cf06d94a2e87d65a6d210"
+    },
+    "ArbitraryLawFourthMoment": {
+      "path": "research/nightfall/formalization/observability/ArbitraryLawFourthMoment.lean",
+      "sha": "e73d1d8d12b7743a99175382ef293367ad237ee3",
+      "source_sha256": "e0d1dfcc158440a2318b37ad96863dbc8a69e35f587c0580736dd28282e3ed06"
+    },
+    "QuadraticSingleReplacement": {
+      "path": "research/nightfall/formalization/observability/QuadraticSingleReplacement.lean",
+      "sha": "c03cdf4e3024917d110f2bf8bae741575675aa33",
+      "source_sha256": "2d868661e9ff5bc4c66adbd45ae980c6b421e667e7df4a4317380fb48c26faa8"
+    },
+    "QuadraticBernoulliMoment": {
+      "path": "research/nightfall/formalization/observability/QuadraticBernoulliMoment.lean",
+      "sha": "876b13e8d6abc72cfb9f625c544268b60034f024",
+      "source_sha256": "3f8cc0b3901cd6fd819b18f0d58c2e250b21cc4e1d30fc36a945c4fcb1dc67ad"
+    },
+    "ActualProductResampleBridge": {
+      "path": "research/nightfall/formalization/observability/ActualProductResampleBridge.lean",
+      "sha": "0ea1ba7a71920ede0fb4c32b33f983573d393a6a",
+      "source_sha256": "3259776daad812fa03697b8a3f4e775b5d06a399afbc57b38a1057c710c27bcd"
+    },
+    "ActualSourceQuadraticSectorSplit": {
+      "path": "research/nightfall/formalization/observability/ActualSourceQuadraticSectorSplit.lean",
+      "sha": "cb6568b55ba8bb011d651d653dd7b85ecbe45443",
+      "source_sha256": "ae8dc70c6bc2b65b4f28d1a043429e1bb207342ec702442157c800cb5b6cc1a9"
+    },
+    "ActualSourceNoiseEfronStein": {
+      "path": "research/nightfall/formalization/observability/ActualSourceNoiseEfronStein.lean",
+      "sha": "cc5c01722a5dfd25e2bdbe4c3574eca5fd6ab807",
+      "source_sha256": "ab83b881403c3a5cf9085f71d72fb38670ca64515ea2f36dc4a6ecc5828e59fb"
+    },
+    "ActualESGreedyOwnership": {
+      "path": "research/nightfall/formalization/observability/ActualESGreedyOwnership.lean",
+      "sha": "78747fd3a6a8d150d78ba16fd60f4eaf76a7b851",
+      "source_sha256": "91858a5aa262c0adfe433b1fb8b025c01e749c8193e8c154ef9fa67b6f95ab3b"
+    },
+    "ActualSourceMatchingCover": {
+      "path": "research/nightfall/formalization/observability/ActualSourceMatchingCover.lean",
+      "sha": "52814088c12f83040dfeabe639b07efda3d36b7a",
+      "source_sha256": "12ab3bbd805f5aed13ff3ea6f180b3629e41bf8f87e93df5f81bb74e8c4936c6"
+    },
+    "ActualSourcePairAmplitudes": {
+      "path": "research/nightfall/formalization/observability/ActualSourcePairAmplitudes.lean",
+      "sha": "477d0a67616f3544d47371fb515e1c27ad7d620a",
+      "source_sha256": "b865c75789a6edaae0c5f1b86d3eae5478689724bc07b4863e110fd1953fef6e"
+    },
+    "ActualSourceFiniteSampleLaw": {
+      "path": "research/nightfall/formalization/observability/ActualSourceFiniteSampleLaw.lean",
+      "sha": "789472f2415b2c200b7ea89fed0a8d80a8685180",
+      "source_sha256": "e55e9f33554a0e831db465845b88ef0c9939ad0dccf64e5f326d97deb3eaca02"
+    },
+    "ActualProductSourcePairCentering": {
+      "path": "research/nightfall/formalization/observability/ActualProductSourcePairCentering.lean",
+      "sha": "d012087f65bcf1e18557bba9889c43ce3e81b307",
+      "source_sha256": "6f1641cc0518d5c727303620e6a5e6fdd1369ee0a23da4921bfdb8395e60086d"
+    },
+    "ActualSourceCanonicalPair": {
+      "path": "research/nightfall/formalization/observability/ActualSourceCanonicalPair.lean",
+      "sha": "13b78736afd93128448ce6a91e9e6096165acf15",
+      "source_sha256": "bdfbd1e6bb7a661a2f01860e5c3c5ec2e9ff99f7fbfabb96830a8cba60496ac6"
+    },
+    "ActualProductSourceMarginal": {
+      "path": "research/nightfall/formalization/observability/ActualProductSourceMarginal.lean",
+      "sha": "890176166af0b17eb607ca08448f697e1a7ed338",
+      "source_sha256": "c580e8b4555a3af52fb609fd9d4e638ba88d26b1057181ea522919bae7efacad"
+    },
+    "ActualSourceMeanSectionJensen": {
+      "path": "research/nightfall/formalization/observability/ActualSourceMeanSectionJensen.lean",
+      "sha": "778856d5bd56abf572b27a551c939600e84f2750",
+      "source_sha256": "2c217b2dbb83e6c7707e20d17dd88b834c8fe3e764d865426b9a78792393bffe"
+    },
+    "ActualSourceConditionalSection": {
+      "path": "research/nightfall/formalization/observability/ActualSourceConditionalSection.lean",
+      "sha": "2bbf5c46b94734c0654023fda47703cc9378f840",
+      "source_sha256": "3024701b2080af35777f0b0ab4cdb1a61af42ffe8c437a537199b281d754c6cf"
+    },
+    "ActualSourceConditionalProjection": {
+      "path": "research/nightfall/formalization/observability/ActualSourceConditionalProjection.lean",
+      "sha": "0274521fcba86d9a6ac1e094374214c10c8eab47",
+      "source_sha256": "4ddb8061c00eff12339db07c098f3b4fec0cf8663fba6b10cd28901c55bcd74f"
+    },
+    "ActualSourceSingletonProjection": {
+      "path": "research/nightfall/formalization/observability/ActualSourceSingletonProjection.lean",
+      "sha": "57bc97f0e22efd7542a76fff1df89ae8ea55a539",
+      "source_sha256": "5b5fc78af55561964272b05b9857f8dbc15bf2b89b026fead67737149dd230d0"
+    },
+    "QuadraticSwitchingIdentity": {
+      "path": "research/nightfall/formalization/observability/QuadraticSwitchingIdentity.lean",
+      "sha": "9bcbbf495bce4b39ffccc190d41556bac54ef85c",
+      "source_sha256": "7eb47574647b19bd86ea720cf1a548b6272f8176f84278791b5c9eeb2747e6dc"
+    },
+    "ActualProductSoftStar": {
+      "path": "research/nightfall/formalization/observability/ActualProductSoftStar.lean",
+      "sha": "152a59fb4e5a2b7cd08d3c34f64a19292239f3fa",
+      "source_sha256": "4dee02b03f716fa53093332e0394d801cbf6543957071c15741fbc2c5f90edf6"
+    },
+    "ActualSourceGeneralMatching": {
+      "path": "research/nightfall/formalization/observability/ActualSourceGeneralMatching.lean",
+      "sha": "cd0e904fa0ca691954b79cff5cb6813a5ead84f9",
+      "source_sha256": "48412f3a7e3d3507652156f3df6295e02c1f66bda51418152f4b04367780adea"
+    },
+    "ActualSourceAmplitudeRectangles": {
+      "path": "research/nightfall/formalization/observability/ActualSourceAmplitudeRectangles.lean",
+      "sha": "52a79d96044154ff8638d7a02e853b8255bd765f",
+      "source_sha256": "235c55212e4b241ed7ca71dbbc88c886baaa922e3c45d0eddf1f0e56ad3fb9e1"
+    },
+    "WeightedGreedyMatching": {
+      "path": "research/nightfall/formalization/observability/WeightedGreedyMatching.lean",
+      "sha": "c77ae49d4f28e4fe5ab3a131825ef386e123e26c",
+      "source_sha256": "03283fdebb7c153a3022d45204202dbb777341911a3d00e39a486916235de022"
+    },
+    "WeightedGreedyCover": {
+      "path": "research/nightfall/formalization/observability/WeightedGreedyCover.lean",
+      "sha": "418c3dfc6f107970006252925954da2c4e372f7f",
+      "source_sha256": "3f64d38da5a0e88e48b42b8f5a45855392033b804757b76555fab93fafaefa21"
+    },
+    "ActualProductSoftStarParseval": {
+      "path": "research/nightfall/formalization/observability/ActualProductSoftStarParseval.lean",
+      "sha": "f8b130cb1dca7214531165090acd4d51969c49bc",
+      "source_sha256": "645bf98289092c345712f158f853e95fdc992aa81a7f3171439b40683addc7fc"
+    },
+    "ActualProductSourceDerivedStar": {
+      "path": "research/nightfall/formalization/observability/ActualProductSourceDerivedStar.lean",
+      "sha": "74b3594976ff3201b55f2d9f6b43f543ec04de2d",
+      "source_sha256": "998e12d06d72cad401bb9672964687d9bc06b2f0f51508e900c2b3cc1ad1bdec"
+    },
+    "QuadraticMatchedParity": {
+      "path": "research/nightfall/formalization/observability/QuadraticMatchedParity.lean",
+      "sha": "13ab8937bf14274eacce25caaf35f4c9fb9f55a3",
+      "source_sha256": "b495df348ac1dd818159300d20b0fff17680d65195bfdaa4b041cc22c4518d70"
+    },
+    "ActualSourceQuadraticRectangles": {
+      "path": "research/nightfall/formalization/observability/ActualSourceQuadraticRectangles.lean",
+      "sha": "de5b9056d8d9dbcfa70d4d2407e20b286c1825a2",
+      "source_sha256": "ac881ea335ae3349e376923991dc402082bc6c0c4dfc1986055ef674cf02b6f2"
+    },
+    "QuadraticHybridTelescoping": {
+      "path": "research/nightfall/formalization/observability/QuadraticHybridTelescoping.lean",
+      "sha": "8ff2638bb508a557c3bdb8f9dc09c42a6cb77d55",
+      "source_sha256": "6f0161ef5ecdf812b8a30a9513eb038730fb60d9fa14d9d985e0a5ba479a666f"
+    },
+    "CenteredRectangles": {
+      "path": "research/nightfall/formalization/observability/CenteredRectangles.lean",
+      "sha": "4c34adc87197f920a51cf127b83aa654394b26d5",
+      "source_sha256": "3b643231e0e4316bbe745cb4c05301f7b2a875e5de465fdc058780408e168212"
+    },
+    "ActualProductSoftStarEnergy": {
+      "path": "research/nightfall/formalization/observability/ActualProductSoftStarEnergy.lean",
+      "sha": "09c9d3d122a5a33091e5a0ecc09c34e3377235e6",
+      "source_sha256": "991bdd2d8fcbc68baf39e9abfd353a56bc790a47f48664822c1632f1e062a715"
+    },
+    "ParityBlockCancellation": {
+      "path": "research/nightfall/formalization/observability/ParityBlockCancellation.lean",
+      "sha": "a96ca7887eaca3f2b3caa5a4d104b143524c1769",
+      "source_sha256": "6ceea53cf3ce8ec5d8f4e70f94eb95e7f3ebfeff69e32bb2f9befa95689f3235"
+    }
+  }
+}

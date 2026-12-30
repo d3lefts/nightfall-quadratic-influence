@@ -1,0 +1,41 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Nightfall.Palomar.QuadraticInfluence.commonFinite",
+    "Nightfall.Palomar.QuadraticInfluence.nativeFiniteSupported",
+    "Nightfall.Palomar.QuadraticInfluence.generalProduct"
+  ],
+  "definition_names": [
+    "Nightfall.Observability.ActualProductMergeTower.originalMass",
+    "Nightfall.Observability.ActualSourceANOVA.merge",
+    "Nightfall.Observability.ActualSourceANOVA.condExp",
+    "Nightfall.Observability.ActualSourceANOVA.esComp",
+    "Nightfall.Observability.ActualSourceANOVA.ESDegreeLE",
+    "Nightfall.Observability.ActualSourceVarianceEnergy.sourceMean",
+    "Nightfall.Observability.ActualSourceVarianceEnergy.sourceVariance",
+    "Nightfall.Observability.ActualSourceInfluenceEnergy.sourceInfluence",
+    "Nightfall.InfinitePiQ2DegreeRetraction.delta",
+    "Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeMass",
+    "Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeMean",
+    "Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeVariance",
+    "Nightfall.InfinitePiQ2NativeHeterogeneousTerminal.nativeInfluence",
+    "Nightfall.InfinitePiQ2NativeSupportedTerminal.NativeSupported",
+    "Nightfall.InfinitePiQ2NativeSupportedTerminal.NativeSupportedDegreeTwo",
+    "Nightfall.InfinitePiQ2Density.sourceL2Variance",
+    "Nightfall.InfinitePiQ2InfluenceStability.sourceOtherIndices",
+    "Nightfall.InfinitePiQ2InfluenceStability.sourceOtherSigma",
+    "Nightfall.InfinitePiQ2InfluenceStability.sourceOtherProjection",
+    "Nightfall.InfinitePiQ2InfluenceStability.sourceCoordinateResidual",
+    "Nightfall.InfinitePiQ2InfluenceStability.sourceCoordinateInfluence",
+    "Nightfall.InfinitePiQ2HoeffdingDegree.coordSigma",
+    "Nightfall.InfinitePiQ2HoeffdingDegree.HoeffdingComponent",
+    "Nightfall.InfinitePiQ2HoeffdingDegree.HoeffdingDegreeLeTwo"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
