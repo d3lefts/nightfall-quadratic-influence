@@ -84,7 +84,7 @@ theorem original_source_generated_cubic_jensen_package
   exact ⟨hsource.1, hsource.2,
     actual_source_owned_cubic p hp hp1 f c hc hcover i⟩
 
-private noncomputable def K : ℝ :=
+noncomputable def K : ℝ :=
   5*Real.sqrt 3 + 2*(1+Real.sqrt 2)*(Real.sqrt 13-Real.sqrt 3) + 8*gamma
 
 theorem actual_source_q2_364_given_additive_budget

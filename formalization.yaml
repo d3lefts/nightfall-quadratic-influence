@@ -50,7 +50,8 @@ automation:
 fidelity:
   divergences: >-
     Historical formal statements and proof code are unchanged up to mechanical
-    Lean module-system headers and import visibility. Challenge independently
+    Lean module-system headers, import visibility, two helper-definition
+    visibility changes, and one scoped elaboration heartbeat allowance. Challenge independently
     copies all twenty-four concrete definitions and the precise terminal
     statements. Solution's wrapper endpoints directly apply the historical
     theorems. The general degree hypothesis is exactly the source L²-closed

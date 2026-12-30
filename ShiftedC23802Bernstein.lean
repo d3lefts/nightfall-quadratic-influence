@@ -14,7 +14,7 @@ This file makes no independent probabilistic claim.
 
 namespace Nightfall.ShiftedC23802Bernstein
 
-private noncomputable def normalizedPoly (x t : ℝ) : ℝ :=
+noncomputable def normalizedPoly (x t : ℝ) : ℝ :=
   3-(1-t)^2*(3-2*x^4+(200000/11901)*x*(1-x^2)*t+(2500000000/141633801)*(1-x^2)*t^2)
 
 private theorem box_1 (x t : ℝ)

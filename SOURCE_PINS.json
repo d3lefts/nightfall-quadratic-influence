@@ -2,7 +2,7 @@
   "historical_commit": "4648e6da919b0fc1da91d47480cddc45c424233a",
   "original_lean_toolchain": "leanprover/lean4:v4.36.0-rc2",
   "mathlib_commit": "9d581dfff2e41de989072ea63abf3daf69311520",
-  "transformation": "module header, public imports, @[expose] public section; otherwise exact original bytes",
+  "transformation": "module header, public imports, @[expose] public section; scoped heartbeat increase and two visibility-only definition changes detailed in port_patches; otherwise exact original bytes",
   "modules": {
     "InfinitePiQ2HoeffdingDegree": {
       "path": "research/nightfall/formalization/universal/InfinitePiQ2HoeffdingDegree.lean",
@@ -598,6 +598,23 @@
       "path": "research/nightfall/formalization/observability/ParityBlockCancellation.lean",
       "sha": "a96ca7887eaca3f2b3caa5a4d104b143524c1769",
       "source_sha256": "6ceea53cf3ce8ec5d8f4e70f94eb95e7f3ebfeff69e32bb2f9befa95689f3235"
+    }
+  },
+  "port_patches": {
+    "Q2625GoldenTrade.lean": {
+      "original": "theorem cubic_to_sharp_affine",
+      "port": "set_option maxHeartbeats 2000000 in\ntheorem cubic_to_sharp_affine",
+      "reason": "Scope elaboration heartbeat allowance to one theorem; proof unchanged."
+    },
+    "ShiftedC23802Bernstein.lean": {
+      "original": "private noncomputable def normalizedPoly",
+      "port": "noncomputable def normalizedPoly",
+      "reason": "Export original helper definition used in the type of a public theorem; body and theorem statements unchanged."
+    },
+    "ActualSourceQ2364Terminal.lean": {
+      "original": "private noncomputable def K : ℝ",
+      "port": "noncomputable def K : ℝ",
+      "reason": "Export original helper definition used in the type of a public theorem; body and theorem statements unchanged."
     }
   }
 }

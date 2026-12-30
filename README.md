@@ -22,7 +22,7 @@ The exact development is preserved from [NIGHTFALL source pin 4648e6d](https://g
 
 ## Verification
 
-Lean 4.36.0-rc2 and exact Mathlib commit 9d581dfff2e41de989072ea63abf3daf69311520. Original source had three named standard-axiom receipts; the module-system port and isolated Challenge/Solution wrappers remain subject to full separate registry preflight. No claim of a registered Palomar result is made until that completes. The historical code uses the normalized real conditional expectation, canonical source variance, and genuine original-law influences, not a model with synthetic independent neighbors.
+Lean 4.36.0-rc2 and exact Mathlib commit 9d581dfff2e41de989072ea63abf3daf69311520. Original source had three named standard-axiom receipts; the module-system port and isolated Challenge/Solution wrappers remain subject to full separate registry preflight. The first preflight (run 52656049816) exported Challenge successfully but stopped at Solution elaboration: a scoped heartbeat increase and two helper-definition visibility changes preserve the source proof bodies. SOURCE_PINS.json records these reversible port patches. No claim of a registered Palomar result is made until that completes. The historical code uses the normalized real conditional expectation, canonical source variance, and genuine original-law influences, not a model with synthetic independent neighbors.
 
 ```bash
 lake exe cache get

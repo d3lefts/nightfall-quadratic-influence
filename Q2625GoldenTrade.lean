@@ -14,6 +14,7 @@ namespace Nightfall.Q2625GoldenTrade
 
 open Nightfall.Q2625Golden
 
+set_option maxHeartbeats 2000000 in
 theorem cubic_to_sharp_affine
     (s z c T : ℝ)
     (hs : 0 ≤ s) (hz : 0 ≤ z) (hc : 0 ≤ c) (hT : 0 ≤ T)
